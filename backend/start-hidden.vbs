@@ -1,0 +1,1 @@
+CreateObject("WScript.Shell").Run "cmd /c taskkill /f /im uvicorn.exe >nul 2>&1 && ""C:\BG Remover\backend\venv\Scripts\uvicorn.exe"" app.main:app --port 8001 --app-dir ""C:\BG Remover\backend""", 0, False
